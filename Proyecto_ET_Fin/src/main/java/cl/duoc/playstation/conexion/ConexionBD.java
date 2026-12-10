@@ -1,4 +1,4 @@
 package cl.duoc.playstation.conexion;
 
-public class ConeionBD {
+public class ConexionBD {
 }
