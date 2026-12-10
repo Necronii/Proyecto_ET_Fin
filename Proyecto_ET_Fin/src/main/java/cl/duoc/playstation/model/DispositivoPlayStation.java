@@ -22,7 +22,7 @@ public abstract class DispositivoPlayStation {
 
     public void setId(int id) {
         if (id < 0 ){
-            throw new IllegalArgumentException("El id debe ser mayor a 0 ")
+            throw new IllegalArgumentException("El id debe ser mayor a 0 ");
         }
         this.id = id;
     }
@@ -61,5 +61,5 @@ public abstract class DispositivoPlayStation {
     }
 
     public abstract String getTipo(); //devuelve si es consola o mando
-    public abstract double calcularCostoMantencion(); //devuelve costo mantencion si esque 
+    public abstract double calcularCostoMantencion(); //devuelve costo mantencion si esque
 }
