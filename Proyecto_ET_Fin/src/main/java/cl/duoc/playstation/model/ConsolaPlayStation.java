@@ -66,7 +66,7 @@ public class ConsolaPlayStation extends DispositivoPlayStation implements Garant
     }
 
     @Override
-    public double calcularCostoMantenimiento() {
+    public double calcularCostoMantencion() {
         double costo = COSTO_BASE + (capacidadTb * COSTO_POR_TB);
         if (lectorDisco) {
             costo += costo * RECARGO_LECTOR;
