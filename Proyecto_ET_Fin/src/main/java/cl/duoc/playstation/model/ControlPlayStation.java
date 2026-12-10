@@ -42,7 +42,7 @@ public class ControlPlayStation extends DispositivoPlayStation {
     }
 
     @Override
-    public double calcularCostoMantenimiento() {
+    public double calcularCostoMantencion() {
         int antiguedad = ANIO_MAXIMO - getAnioFabricacion();
         double costo = COSTO_BASE + (antiguedad * COSTO_POR_ANTIGUEDAD);
         if (edicionPro) {
