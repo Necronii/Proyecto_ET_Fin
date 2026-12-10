@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="540.0" prefWidth="650.0" spacing="12.0" stylesheets="@Stilo.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.playstation.controller.NuevoClienteController">
+    <children>
+        <Label text="Registrar Dispositivo - PlayStation Care" />
+        <ComboBox fx:id="cmbTipo" prefHeight="35.0" prefWidth="280.0" />
+        <TextField fx:id="txtModelo" maxWidth="280.0" promptText="Modelo (ej: PS5 Slim, DualSense)..." />
+        <TextField fx:id="txtNombre" maxWidth="280.0" promptText="Nombre del cliente..." />
+        <TextField fx:id="txtAnio" maxWidth="280.0" promptText="Año fabricación (2013 - 2026)..." />
+
+
+        <VBox fx:id="boxConsola" alignment="CENTER" spacing="10.0">
+            <children>
+                <TextField fx:id="txtEdicion" maxWidth="280.0" promptText="Edición (ej: Estándar, Digital, Pro)..." />
+                <TextField fx:id="txtCapacidadTb" maxWidth="280.0" promptText="Capacidad en TB (1 a 4)..." />
+                <HBox alignment="CENTER" spacing="20.0">
+                    <children>
+                        <CheckBox fx:id="chkLectorDisco" text="Con Lector de Disco" />
+                        <CheckBox fx:id="chkGarantia" text="Garantía Activa" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+
+        <VBox fx:id="boxControl" alignment="CENTER" managed="false" spacing="10.0" visible="false">
+            <children>
+                <TextField fx:id="txtTipoConexion" maxWidth="280.0" promptText="Tipo conexión (Inalámbrico / USB-C)..." />
+                <CheckBox fx:id="chkEdicionPro" text="Edición Pro (DualSense Edge)" />
+            </children>
+        </VBox>
+
+        <Label fx:id="lblResultado" alignment="CENTER" maxWidth="450.0" text="" />
+        <HBox alignment="CENTER" spacing="15.0">
+            <children>
+                <Button fx:id="btnGuardar" mnemonicParsing="false" onAction="#handleGuardar" text="Guardar" />
+                <Button fx:id="btnCancelar" mnemonicParsing="false" onAction="#handleCancelar" text="Volver a Lista" />
+            </children>
+        </HBox>
+    </children>
+</VBox>
